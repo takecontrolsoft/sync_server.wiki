@@ -3,6 +3,10 @@
     <img src="https://takecontrolsoft.eu/wp-content/uploads/2023/11/TakeControlTransparentGreenLogo-1.png" alt="Sync Device by Take Control - software & infrastructure" width="15%">
 </picture>
 
+[![License](https://img.shields.io/badge/License-Apache-blue.svg)](Apache)
+[![Sync server CI](https://github.com/takecontrolsoft/sync_server/actions/workflows/main.yml/badge.svg)](https://github.com/takecontrolsoft/sync_server/actions/workflows/main.yml)
+[![Web site](https://img.shields.io/badge/takecontrolsoft.eu-web_site-pink)](https://takecontrolsoft.eu/)
+
 # Wiki page content:
 This page contains installations and setup instructions and documentation.
 > ### [Run sync server with docker image](https://github.com/takecontrolsoft/sync_server/wiki/Run-sync-server-with-docker-image)
