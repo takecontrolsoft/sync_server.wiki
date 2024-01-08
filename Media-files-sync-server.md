@@ -4,10 +4,6 @@
 </picture>
 
 [![Release](https://img.shields.io/badge/Release-v0.0.1_alpha-yellow)](https://github.com/takecontrolsoft/sync_server/releases/tag/v0.0.1-alpha)
-![GitHub release (by tag)](https://img.shields.io/github/downloads/takecontrolsoft/sync_server/v0.0.1-alpha/total)
-![Docker Pulls](https://img.shields.io/docker/pulls/takecontrolorg/sync_server)
-
-
 [![Main](https://github.com/takecontrolsoft/sync_server/actions/workflows/main.yml/badge.svg)](https://github.com/takecontrolsoft/sync_server/actions/workflows/main.yml)
 [![Pull Request](https://github.com/takecontrolsoft/sync_server/actions/workflows/pull_request.yml/badge.svg)](https://github.com/takecontrolsoft/sync_server/actions/workflows/pull_request.yml)
 
