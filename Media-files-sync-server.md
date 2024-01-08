@@ -4,8 +4,6 @@
 [![Linked in](https://img.shields.io/badge/Linked_In-page-blue)](https://www.linkedin.com/company/take-control-si/)
 [![Docker Hub](https://img.shields.io/badge/Docker_Hub-repo-blue)](https://hub.docker.com/repository/docker/takecontrolorg/sync_server/general)
 
-[![Release](https://img.shields.io/github/v/release/takecontrolsoft/sync_server.svg)](https://github.com/takecontrolsoft/sync_server/releases/latest)
-
 # Wiki page content:
 This page contains installations and setup instructions and documentation.
 > ### [Run sync server with docker image](https://github.com/takecontrolsoft/sync_server/wiki/Run-sync-server-with-docker-image)
