@@ -1,3 +1,5 @@
+![Docker Image Size (tag)](https://img.shields.io/docker/image-size/takecontrolorg/sync_server/latest)
+
 
 Open docker hub repository [takecontrolorg](https://hub.docker.com/repository/docker/takecontrolorg/sync_server)
 * Pull the docker image: 
