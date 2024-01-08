@@ -16,17 +16,18 @@ Open docker hub repository [takecontrolorg](https://hub.docker.com/repository/do
 
 ***
 
-To install docker on an ubuntu22.04 machine use:
-* install
+_To install docker on an ubuntu22.04 machine use:_
 
-> `sudo apt install docker.io`
+_* install_
 
-* enable on boot
+_> `sudo apt install docker.io`_
 
-> `sudo systemctl enable --now docker`
+_* enable on boot_
 
-* give permissions
+_> `sudo systemctl enable --now docker`_
 
-> `sudo chmod 666 /var/run/docker.sock`
+_* give permissions_
+
+_> `sudo chmod 666 /var/run/docker.sock`_
 ***
 
