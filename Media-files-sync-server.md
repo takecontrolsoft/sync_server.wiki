@@ -4,12 +4,6 @@
 [![Linked in](https://img.shields.io/badge/Linked_In-page-blue)](https://www.linkedin.com/company/take-control-si/)
 [![Docker Hub](https://img.shields.io/badge/Docker_Hub-repo-blue)](https://hub.docker.com/repository/docker/takecontrolorg/sync_server/general)
 
-[![Project](https://img.shields.io/badge/Project-Sync_Device-darkred)](https://github.com/orgs/takecontrolsoft/projects/1)
-[![License](https://img.shields.io/badge/License-Apache-purple)](https://www.apache.org/licenses/LICENSE-2.0)
-[![Release](https://img.shields.io/badge/Release-v0.0.1_alpha-yellow)](https://github.com/takecontrolsoft/sync_server/releases/tag/v0.0.1-alpha)
-[![Main](https://github.com/takecontrolsoft/sync_server/actions/workflows/main.yml/badge.svg)](https://github.com/takecontrolsoft/sync_server/actions/workflows/main.yml)
-[![Pull Request](https://github.com/takecontrolsoft/sync_server/actions/workflows/pull_request.yml/badge.svg)](https://github.com/takecontrolsoft/sync_server/actions/workflows/pull_request.yml)
-
 # Wiki page content:
 This page contains installations and setup instructions and documentation.
 > ### [Run sync server with docker image](https://github.com/takecontrolsoft/sync_server/wiki/Run-sync-server-with-docker-image)
