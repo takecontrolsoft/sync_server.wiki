@@ -14,6 +14,8 @@ Open docker hub repository [takecontrolorg](https://hub.docker.com/repository/do
 
 > `docker pull takecontrolorg/sync_server:latest`
 
+> `docker run -p 3000:3000 takecontrolorg/sync_server:latest`
+
 ***
 
 _To install docker on an ubuntu22.04 machine use:_
