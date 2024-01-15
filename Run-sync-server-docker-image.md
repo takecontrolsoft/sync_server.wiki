@@ -2,7 +2,7 @@
 
 [![Web site](https://img.shields.io/badge/Web_site-takecontrolsoft.eu-pink)](https://takecontrolsoft.eu/)
 [![Linked in](https://img.shields.io/badge/Linked_In-page-blue)](https://www.linkedin.com/company/take-control-si/)
-[![Docker Hub](https://img.shields.io/badge/Docker_Hub-repo-blue)](https://hub.docker.com/repository/docker/takecontrolorg/sync_server/general)
+[![Docker Hub](https://img.shields.io/badge/docker-takecontrolorg-blue?style=flat&logo=docker)](https://hub.docker.com/repository/docker/takecontrolorg/sync_server/general)
 
 **DockerHub:** 
 
