@@ -15,7 +15,7 @@ Open docker hub repository [takecontrolorg](https://hub.docker.com/repository/do
 
 > `docker pull takecontrolorg/sync_server:latest`
 
-> `docker run -p 3000:3000 --env "LOG_LEVEL=5" takecontrolorg/sync_server:latest` 
+> `docker run -p 3000:3000 --env "LOG_LEVEL=3" takecontrolorg/sync_server:latest` 
 
 where log levels can be as follow: https://pkg.go.dev/github.com/takecontrolsoft/go_multi_log/logger/levels#LogLevel
 
